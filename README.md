@@ -7,7 +7,11 @@
 | 3 | 13 | 36 |
 
 total pages: 84
+
 days over 13 pages: 3
+
 average pages: 14
+
 Days to finish the book: 14
+
 Pages: 210
